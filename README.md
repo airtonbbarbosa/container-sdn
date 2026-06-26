@@ -23,3 +23,12 @@ Container com o Ryu
 ```bash
   ./gerenciar_sdn.sh ryu-custom controlador_lb.py
 ```
+Após isso para garantir o uso do Iperf em outro terminal execute o script dele
+```bash
+  ./iperf_script.sh
+```
+Agora voltando para o terminal com o container da rede Containernet, navegando pelo sistema de arquivos você consegue chegar na raíz e consegue ver a pasta /labs onde contém outros scripts
+
+
+
+
